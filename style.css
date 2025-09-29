@@ -1,0 +1,116 @@
+body {
+  background: #29052c;
+  color: #00ff88;
+  font-family: "Courier New", monospace;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-direction: column;
+  text-align: center;
+  padding: 20px;
+  overflow: hidden;
+}
+h1 {
+  color: #ff4da6;
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+.code {
+  background: #111;
+  padding: 12px;
+  margin: 8px 0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-size: 1.1rem;
+  max-width: 90%;
+  word-wrap: break-word;
+}
+.code:hover {
+  background: #222;
+}
+.reveal {
+  color: #ffdd59;
+  font-weight: bold;
+  font-size: 1.3rem;
+}
+/* Corazones */
+.heart {
+  position: absolute;
+  color: #ff4da6;
+  font-size: 24px;
+  animation: floatUp 4s linear forwards;
+  opacity: 0.8;
+  pointer-events: none;
+}
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-200px) scale(1.5);
+    opacity: 0;
+  }
+}
+
+.header-inicial {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #5a0961;
+  color: white;
+  text-align: center;
+  padding: 12px;
+  font-size: 1.2rem;
+  z-index: 10;
+}
+
+input[type="button"] {
+  border-radius: 12px;
+  padding: 20px;
+  text-align: center;
+  background-color: #5a0961;
+  color: white;
+  border: 2px solid white;
+}
+
+/*Estilos de chat*/
+
+.header-inicial {
+  background: linear-gradient(90deg, #7d1682, #a3206c);
+  padding: 12px;
+  text-align: center;
+  border-radius: 0 0 15px 15px;
+}
+
+.header-inicial h1 {
+  color: #ff4da6;
+  font-family: "Poppins", sans-serif;
+  font-size: clamp(1.2rem, 4vw, 1.8rem); /* adaptable */
+  margin: 0;
+}
+
+.code {
+  font-family: "Courier New", monospace;
+  background: #0a0a0a;
+  color: #00ff88;
+  border-radius: 12px;
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px;
+  margin: 12px auto;
+  width: 100%;
+  max-width: 550px;
+  text-align: center;
+  font-size: clamp(0.7rem, 2.5vw, 1rem);
+  line-height: 1.5;
+  box-shadow: 0 0 12px rgba(0, 255, 136, 0.4);
+  position: relative;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
